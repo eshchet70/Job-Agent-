@@ -115,7 +115,7 @@
    "url": "https://jobs.ashbyhq.com/1password/a835fee8-dc26-44de-87bd-39e081291857",
    "posted_date": "2026-11-18",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": null,
@@ -220,7 +220,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/1dfe3a84-7870-4f3c-a342-f921847288c8",
    "posted_date": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": "$155K – $280K • Offers Equity • Multiple Ranges",
@@ -273,7 +273,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/41cb2a12-e33a-4368-a9f8-0ae0d19c023e",
    "posted_date": "2026-09-03",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": "$140K – $220K • Offers Equity • Multiple Ranges",
@@ -412,7 +412,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/b04cf265-c4f7-48bf-88ec-d4d71f3bdfaa",
    "posted_date": "2026-10-20",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [
     "location_unverified"
@@ -513,7 +513,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/d24de9b2-35b6-456a-843e-a9e01d2facf2",
    "posted_date": "2026-11-27",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": "$155K – $250K • Offers Equity • Multiple Ranges",
@@ -559,7 +559,7 @@
    "url": "https://jobs.ashbyhq.com/openai/176b9de4-a5cf-4655-987c-872da1f5fe57",
    "posted_date": "2026-12-15",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [
     "location_unverified"
@@ -605,7 +605,7 @@
    "url": "https://jobs.ashbyhq.com/openai/2c531790-726c-4d39-b3bd-900c59a09a4d",
    "posted_date": "2026-11-05",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [
     "location_unverified"
@@ -652,7 +652,7 @@
    "url": "https://jobs.ashbyhq.com/openai/6b8eed3a-d549-4df8-9ac7-134d4d52c600",
    "posted_date": "2026-08-17",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": "CA$297K – CA$330K • Offers Equity",
@@ -787,7 +787,7 @@
    "url": "https://jobs.dropbox.com/listing/8405840?gh_jid=8405840",
    "posted_date": "2026-12-02",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": null,
@@ -819,6 +819,56 @@
     "evidence": "4 requirement(s) backed by evidence library items: BELL-TCO-01, BELL-PORTFOLIO-01, BELL-PAYMENTS-01."
    }
   },
+  "greenhouse:dropbox:8465428": {
+   "id": "greenhouse:dropbox:8465428",
+   "identity": "dropbox|chief of staff to cto",
+   "source": "board",
+   "source_key": "greenhouse:dropbox",
+   "portal": "Greenhouse",
+   "company": "Dropbox",
+   "title": "Chief of Staff to CTO",
+   "location": "Remote - Canada: Select locations",
+   "country": "Canada",
+   "work_model": "remote",
+   "url": "https://jobs.dropbox.com/listing/8465428?gh_jid=8465428",
+   "posted_date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "flags": [],
+   "compensation": null,
+   "description": "Role Description \n\n We’re looking for a strategic Chief of Staff to partner with Dropbox’s Chief Technology Officer. You’ll serve as a trusted advisor to the CTO advance priorities, address issues across teams, and prepare for important decisions. You’ll lead selected cross-functional initiatives, bring together the information leaders need to act, and ensure decisions translate into clear commitments and follow-through.\n\n You will work across Engineering, Security, Business Platform, and Developer P roductivity and partner with leaders in Product, Infrastructure, and go-to-market to ensure roadmaps, dependencies, and customer commitments stay aligned You’ll also work closely with Finance, People, Legal, Communic a tions a nd the Executive Team to move company priorities forward. \n\n Responsibilities \n\n• Lead selected cross-functional initiatives supporting the CTO’s priorities, coordinating execution with accountable leaders and escalating decisions that require the CTO’s direction.\n\n• Partner with functional leaders, program management and the CTO’s Executive Business Partner to prepare and run leadership reviews, planning sessions and offsites. Document decisions, owners, and next steps so teams can find them and act on them in Dropbox’s Virtual First environment . Help teams embed the CTO’s expectations for readiness, document quality and ownership into existing workflows.\n\n• Represent the CTO in executive forums and steering committees. Make decisions within agreed limits, escalate when needed, and track commitments to the CEO, Board, customers, and the organization. \n\n• Ensure the measures, monitoring and dashboards needed to assess delivery speed, quality, reliability and developer productivity are in place with functional owners. Use engineering, security and platform data to identify risks and opportunities, recommend improvements, and brief the CTO and Executive Team. \n\n• Partner with Finance and functional leaders to review Engineering costs, efficiency and return on investment, including AI tools and vendors. Connect usage and spending to productivity, quality and business outcomes, and help leaders assess trade-offs across investments and strategic initiatives. Help leaders weigh trade-offs across investments, headcount, vendors, and strategic initiatives. \n\n• Draft internal communications, strategy memos, and executive presentations. Prepare the CTO for Executive Team and Board reviews , coordinating contributors, reconciling supporting data and allowing time for substantive review. Coordinate Privacy, Trust, and Audit Committee commitments with Security, Legal and governance partners. Partner with Communications on internal messages and the CTO’s external presence.\n\n• Support AI productivity priorities across Engineering, Product and Design, surfacing adoption barriers and tracking whether initiatives improve delivery and quality. Track emerging technologies, competitor moves, and customer signals to inform the CTO’s decisions. \n\n• Advise the CTO and HRBPs on organizational design , performance, and leadership dynamics. Partner with People on engagement, retention, talent strategy , leadership development needs and communications for organizational changes. \n\n• As needed, s upport technical due diligence for potential acquisitions and partnerships. \n\n• Coordinate executive communications and follow-through during significant security or operational incidents, in partnership with incident owners and Communications.\n\n Requirements \n\n• 10 + years of experience in technical program management, product management, engineering, business operations, strategy, consulting, or a related field. \n\n• Strong technical and business acumen, with experience in an engineering-heavy environment and the fluency to work credibly with principal engineers, architects, and senior engineering leaders. Experience in SaaS, infrastructure, or platforms is preferred. \n\n• Track record of leading high-impact, cross-functional initiatives and managing multiple priorities and stakeholders, ideally in a large technology organization. \n\n• Strong analytical skills and the ability to translate complex data into clear recommendations. \n\n• Strong written and verbal communication skills, including the ability to distill complex topics and help executives make decisions. \n\n• Experience running leadership meetings, business reviews, offsites, and planning cycles. \n\n• Experience acting on an executive’s behalf with sound judgment, discretion, and a collaborative, low-ego approach. \n\n Preferred Qualifications\n\n• Experience working in SaaS \n\n• Hands-on engineering, technical program management, or technical background \n\n• Familiarity with engineering budgeting, infrastructure cost management, and capacity or headcount planning \n\n• Experience supporting a senior executive (e.g., CTO, CPO, VP Engineering, VP Product) in a Chief of Staff or strategic operations capacity \n\n• Prior experience as an engineering manager, director of engineering, or principal TPM \n\n• Experience implementing engineering metrics frameworks \n\n• Background in product management, design, or product operations \n\n• Experience with experimentation, pricing and packaging, or monetization \n\n• Exposure to product marketing and launch coordination with go-to-market teams \n\n Durable Skills\n\n AI fluency means using these tools to amplify human judgment, not replace it. We believe people with these skills will thrive as work and technology continue to evolve: \n\n• Awareness: U nderstand yourself and others . \n\n• Judgment: E valuat e information and mak e decisions in complex situations . \n\n• Adaptability: L earn, adjust, and stay effective through change . \n\n• Connection: C ommunicat e , collaborat e , and build trust . \n\n To learn more about why these skills matter and what the data shows about thriving through change, read this blog post from our Chief People Officer, Melanie Rosenwasser. \n\n Compensation \n Canada Pay Range $166,200 — $224,800 CAD",
+   "role_family": "Technical Program Management",
+   "seniority": "principal",
+   "fit_score": 82.0,
+   "tier": "tier_1",
+   "ats_readiness": 53.8,
+   "barriers": [],
+   "authorization": "eligible",
+   "matched_keywords": [
+    "technical program management",
+    "roadmap",
+    "cross-functional",
+    "AI",
+    "TCO",
+    "senior",
+    "lead"
+   ],
+   "missing_supported": [],
+   "missing_unsupported": [
+    "TPM",
+    "budget",
+    "metrics",
+    "principal",
+    "director"
+   ],
+   "fit_notes": {
+    "functional": "Role family 'Technical Program Management' aligns well with candidate target families.",
+    "seniority": "Seniority band 'principal' vs candidate senior/lead/director level.",
+    "location_auth": "Role in Toronto / Canada / Remote — strong location match.",
+    "evidence": "5 requirement(s) backed by evidence library items: BELL-TCO-01, BELL-PORTFOLIO-01, BELL-PAYMENTS-01."
+   }
+  },
   "greenhouse:faire:8974244002": {
    "id": "greenhouse:faire:8974244002",
    "identity": "faire|staff technical program manager security",
@@ -833,7 +883,7 @@
    "url": "https://boards.greenhouse.io/faire/jobs/8974244002?gh_jid=8974244002",
    "posted_date": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": null,
@@ -886,7 +936,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6020719004?gh_jid=6020719004",
    "posted_date": "2026-06-12",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": null,
@@ -935,7 +985,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6261622004?gh_jid=6261622004",
    "posted_date": "2026-11-17",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": null,
@@ -1134,7 +1184,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8938484002?gh_jid=8938484002",
    "posted_date": "2026-11-12",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": null,
@@ -1182,7 +1232,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8952093002?gh_jid=8952093002",
    "posted_date": "2026-11-19",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": null,
@@ -1280,7 +1330,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8411878?gh_jid=8411878",
    "posted_date": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": null,
@@ -1427,7 +1477,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8042055",
    "posted_date": "2026-07-07",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [
     "location_unverified"
@@ -1476,7 +1526,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8114397",
    "posted_date": "2026-08-07",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": null,
@@ -1520,7 +1570,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8282859",
    "posted_date": "2026-10-15",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [
     "location_unverified"
@@ -1549,6 +1599,49 @@
     "seniority": "Seniority band 'lead/director' vs candidate senior/lead/director level.",
     "location_auth": "Role in Toronto / Canada / Remote — strong location match.",
     "evidence": "4 requirement(s) backed by evidence library items: BELL-TCO-01, BELL-PORTFOLIO-01, BELL-PAYMENTS-01."
+   }
+  },
+  "greenhouse:stripe:8499408": {
+   "id": "greenhouse:stripe:8499408",
+   "identity": "stripe|ai transformation lead marketing",
+   "source": "board",
+   "source_key": "greenhouse:stripe",
+   "portal": "Greenhouse",
+   "company": "Stripe",
+   "title": "AI Transformation Lead, Marketing",
+   "location": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada",
+   "country": "Canada",
+   "work_model": "remote",
+   "url": "https://stripe.com/jobs/search?gh_jid=8499408",
+   "posted_date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "flags": [],
+   "compensation": null,
+   "description": "Who we are\n\n About Stripe\n\n Stripe is a financial infrastructure platform for businesses. Millions of companies — from the world's largest enterprises to the most ambitious startups — use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n\n About the team\n\n The Stripe Marketing organization is undergoing a fundamental transformation in how it works. We're building a team of Forward Deployed AI Accelerators (FDAs) embedded directly with marketing cohorts to make AI the default mode for all work — not an occasional tool, but the foundation of how every marketer at Stripe executes.\n\n Today, marketers are already achieving remarkable results — building their own data dashboards, creating agents that compress multi-day processes, and authoring tools that accelerate workflows. The FDA team exists to take what's working and systematically scale it across the entire marketing organization.\n\n What you'll do\n\n As a Forward Deployed AI Accelerator, you'll be embedded with a cohort of 25–45 marketers organized by functional team, shared workflow, or location. You'll build alongside them, and you'll help them fundamentally change how they operate. Your measure of success is the number of workflows you've permanently transformed and the extent to which those in your cohort start any task with an AI tool.\n\n Responsibilities\n\n• Identify and document the highest-leverage workflow transformations within your cohort's day-to-day work by deeply understanding their processes and outputs\n\n• Build custom tools, agents, automations, and skills tailored to each marketer's specific responsibilities\n\n• Coach and partner with each marketer through a progressive journey — from awareness, to first win, to regular AI integration, to full workflow transformation, to self-sufficiency\n\n• Teach marketers to build and iterate on their own tools over time, creating independence\n\n• Recognize patterns across your cohort and systematically scale what works — a tool built for one marketer will be reusable for their peers\n\n• Document every tool, playbook, and transformation pattern you build so the entire FDA team uses each other's work\n\n• Share wins visibly within your cohort and with leadership to build momentum, inspire, and celebrate success\n\n• Track individual and cohort progress rigorously against a defined maturity model, moving every marketer toward self-sustaining, AI-first work\n\n• Prepare marketers for an agentic future — not just prompt writing, but designing, building, and overseeing autonomous, multi-agent workflows\n\n Who you are\n\n We're looking for people who have already lived the transformation they'll be driving for others. You've used AI to fundamentally change how work gets done, not as a novelty, but as your default operating mode.\n\n• You are a deep AI practitioner. You build agents, automations, and tools fluently. You don't just know what AI can do in theory. You've built things that changed how real teams operate, and the people you built for actually use what you shipped. You build in real time alongside the people you support.\n\n• You spot transformation opportunities and execute on them. You look at a team's workflows and see where AI changes the economics: where existing work can be done in a fraction of the time, or where entirely new programs become viable that weren't worth doing before. Then you build the thing, not just the slide.\n\n• You understand marketing work. You either have direct experience in marketing or quickly learn the workflows, deliverables, tools, and pressures of your assigned cohort. You know that understanding someone's work is a prerequisite to transforming it.\n\n• You are a pattern recognizer. When you build something that works for one person, you immediately see how it applies to others. You think in systems, not one-off solutions.\n\n• You are a strong communicator. You explain technical concepts clearly to non-technical audiences, adapt your style to different people, and make progress visible to leadership and stakeholders.\n\n• You are high-caliber, persistent, and versatile. Your skills and experience are valuable across the company. You're the kind of person who succeeds in many roles at Stripe.\n\n• You bias toward action and speed. You'd rather show someone a working proof-of-concept on their own deliverable today than present a polished deck about what's theoretically possible next quarter.\n\n• You are comfortable with ambiguity and evolution. This is a new team building a new operating model. The playbook will be rewritten as we learn. You thrive in that environment.\n\n Minimum requirements\n\n• 5+ years of professional experience in a role requiring diagnostic thinking, problem-solving, and cross-functional collaboration\n\n• Demonstrated, hands-on experience building and deploying AI-powered agents, tools, automations, or workflows that real people use in their actual work, whether that made existing processes meaningfully more efficient or made previously unviable work possible for the first time\n\n• Proficiency with AI development tools and platforms (e.g., Claude Code, Codex, custom agent frameworks, API integrations, workflow automation tools)\n\n• Strong written and verbal communication skills, with the ability to explain technical concepts to non-technical audiences and adapt your style to different learners\n\n• Comfort working across multiple workstreams and relationships simultaneously (you'll be supporting 25–45 marketers at varying stages of their AI journey)\n\n• Track record of coaching, teaching, or enabling others, with evidence that people you've helped actually changed how they work\n\n Preferred qualifications\n\n• Experience in a formal AI transformation role where the job was substantially about identifying opportunities for workflow transformation and executing on them with hands-on builds\n\n• Experience helping people become more expert AI users and capable builders\n\n• Experience in marketing, marketing operations, growth, or a closely adjacent function, including familiarity with marketing technology stacks (e.g., Marketo, Salesforce, analytics platforms, content management tools)",
+   "role_family": "AI/Data Program",
+   "seniority": "lead/director",
+   "fit_score": 74.3,
+   "tier": "tier_2",
+   "ats_readiness": 68.3,
+   "barriers": [],
+   "authorization": "eligible",
+   "matched_keywords": [
+    "cross-functional",
+    "AI",
+    "transformation",
+    "operating model",
+    "lead",
+    "automation"
+   ],
+   "missing_supported": [],
+   "missing_unsupported": [],
+   "fit_notes": {
+    "functional": "Role family 'AI/Data Program' aligns well with candidate target families.",
+    "seniority": "Seniority band 'lead/director' vs candidate senior/lead/director level.",
+    "location_auth": "Role in Toronto / Canada / Remote — strong location match.",
+    "evidence": "2 requirement(s) backed by evidence library items: BELL-PAYMENTS-01, AMZN-CATALOG-01, IBM-CLM-01."
    }
   },
   "greenhouse:tenstorrent:5163445007": {
@@ -1656,7 +1749,7 @@
    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5265014007",
    "posted_date": "2026-10-13",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": null,
@@ -1703,7 +1796,7 @@
    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5270577007",
    "posted_date": "2026-10-21",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": null,
@@ -1746,7 +1839,7 @@
    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5280714007",
    "posted_date": "2026-10-30",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": null,
@@ -1794,10 +1887,9 @@
    "posted_date": "2026-11-20",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-17",
-   "status": "open",
+   "status": "closed",
    "flags": [],
    "compensation": null,
-   "description": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and semiconductors. Our diverse team of technologists have developed a high performance RISC-V CPU from scratch, and share a passion for AI and a deep desire to build the best AI platform possible. We value collaboration, curiosity, and a commitment to solving hard problems. We are growing our team and looking for contributors of all seniorities.\n We are looking for a Technical Program Manager to lead the integrated plan for taking new AI silicon from pre-silicon readiness through post-silicon bring-up and validation, while coordinating firmware, low-level drivers, and system software delivered on Tenstorrent products. This role connects silicon enablement and system software teams with engineering, manufacturing, operations, and external partners to ensure readiness is measurable, risks are surfaced early, and critical dependencies stay on schedule.\n\n This role is hybrid, based out of Toronto, Canada or Vancouver, Canada.\n\n We welcome candidates at various experience levels for this role. During the interview process, candidates will be assessed for the appropriate level, and offers will align with that level, which may differ from the one in this posting.\n\n Who You Are \n\n• Bachelor’s degree or higher in Electrical Engineering, Computer Engineering, Computer Science, or a related field, with 4+ years of hands-on technical experience in silicon validation, firmware, embedded software, high-speed interfaces (e.g., PCIe, Ethernet, or memory), or test infrastructure, and 3+ years leading technical programs.\n\n• Strong understanding of the full silicon enablement lifecycle—from emulation and pre-silicon test development through first power-on, interface bring-up, and validation sign-off.\n\n• Comfort working across hardware and software boundaries, spanning SoC and IP validation, embedded firmware, kernel drivers, host tools, lab/CI infrastructure, ATE screening, and manufacturing test flows.\n\n• Proactive communicator who makes program health and risks transparent, driving alignment and influencing cross-functional teams without direct authority while keeping structure amidst shifting schedules.\n\n• Curious and adaptable mindset with practical experience in areas such as multi-die/chiplet bring-up, FPGA/emulation, Linux/RTOS firmware, Python automation, CI pipelines, or hardware debug interfaces (JTAG/MDIO).\n\n What We Need \n\n• Own the integrated bring-up and validation plan across silicon enablement and system software teams, AI Systems, other Tenstorrent teams, and external partners; define clear dependencies, owners, readiness gates, and dates.\n\n• Track pre-silicon readiness and post-silicon execution against targets, publish evidence at each gate, and reconcile planned test coverage with what runs on silicon.\n\n• Coordinate lab software baselines and shipping release trains across system platforms—aligning firmware, BMC/DMC images, low-level APIs, kernel drivers, and host tools into validated, compatible bundles, while routing field issues back into release scope.\n\n• Plan lab capacity and hardware allocation, track inbound boards, systems, samples, and debug equipment, and partner with manufacturing and operations to move validation tools into production test and provisioning flows.\n\n• Lead bring-up cadence, live-debug triage, cross-functional issue resolution, and vendor dependencies; maintain program plans and dashboards, and turn postmortems and test/yield findings into reusable improvements.\n\n What You Will Learn \n\n• How AI silicon moves from emulation to working, validated hardware and what it takes to make first silicon succeed.\n\n• How validation content, firmware, drivers, tools, lab infrastructure, hardware, and manufacturing tests fit together on one critical path.\n\n• How to measure readiness with concrete evidence, manage changing dependencies, and carry lessons from one chip program into the next.\n\n• How to lead through ambiguity and build trust across hardware and software teams to help engineers solve complex problems faster.\n\n Tenstorrent offers a highly competitive compensation package and benefits, and we are an equal opportunity employer. \n This offer of employment is contingent upon the applicant being eligible to access U.S. export-controlled technology. Due to U.S. export laws, including those codified in the U.S. Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to nationals of certain countries (such as EAR Country Groups D:1, E1, and E2). These requirements apply to persons located in the U.S. and all countries outside the U.S. As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer may be contingent upon your citizenship/permanent residency status or ability to obtain prior license approval from the U.S. Commerce Department or applicable federal agency. If employment is not possible due to U.S. export laws, any offer of employment will be rescinded.",
    "role_family": "Technical Program Management",
    "seniority": "lead/director",
    "fit_score": 77.1,
@@ -1821,7 +1913,8 @@
     "seniority": "Seniority band 'lead/director' vs candidate senior/lead/director level.",
     "location_auth": "Role in Toronto / Canada / Remote — strong location match.",
     "evidence": "3 requirement(s) backed by evidence library items: BELL-PAYMENTS-01, AMZN-CATALOG-01, IBM-CLM-01."
-   }
+   },
+   "closed_on": "2026-12-18"
   },
   "greenhouse:tenstorrent:5303225007": {
    "id": "greenhouse:tenstorrent:5303225007",
@@ -1837,7 +1930,7 @@
    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5303225007",
    "posted_date": "2026-11-22",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": null,
@@ -1881,7 +1974,7 @@
    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5328011007",
    "posted_date": "2026-12-16",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "open",
    "flags": [],
    "compensation": null,
@@ -2006,54 +2099,58 @@
     "evidence": "3 requirement(s) backed by evidence library items: BELL-TCO-01, BELL-PAYMENTS-01, AMZN-CATALOG-01."
    },
    "closed_on": "2026-11-13"
+  },
+  "greenhouse:twilio:8494787": {
+   "id": "greenhouse:twilio:8494787",
+   "identity": "twilio|senior program manager disaster recovery",
+   "source": "board",
+   "source_key": "greenhouse:twilio",
+   "portal": "Greenhouse",
+   "company": "Twilio",
+   "title": "Senior Program Manager - Disaster Recovery",
+   "location": "Remote - US",
+   "country": null,
+   "work_model": "remote",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8494787",
+   "posted_date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "flags": [
+    "location_unverified"
+   ],
+   "compensation": null,
+   "description": "Who we are \n\n At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\n Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n . \n\n Hiring and how we work \n\n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! \n\n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n . \n See yourself at Twilio \n\n Join the team as Twilio’s next Senior Program Manager, Disaster Recovery.\n\n About the job \n\n This position is needed to lead the disaster recovery (DR) program. This leader is responsible for communicating, developing, implementing, maintaining and managing the governance of the \n\n enterprise disaster recovery management (DRM) program. The objective of this program is to support product and IT systems' resilience and timely recovery, regardless of cause. \n\n Responsibilities \n\n In this role, you’ll:\n\n• Lead the annual plan development, review, and executive sign-off lifecycle for critical product and non-product systems\n\n• Actively integrate disaster recovery vulnerabilities, Service Readiness Framework (SRF) findings, and exercise gaps into existing risk frameworks to quantify, score, and systematically drive down operational risk across the company.\n\n• Author clear program updates, annual compliance metrics, and formal responses to internal and external audit findings. \n\n• Partner across the organization to support the execution of unified Gamedays and quarterly technical tests to ensure critical applications fail over predictably. \n\n• Benchmark and audit actual technical execution against strict Recovery Time Objectives (RTO) and Recovery Point Objectives (RPO). \n\n• Convert static, document-heavy continuity playbooks into clean, runnable-style procedures to optimize recovery coordination. \n\n• Review and audit the independent business continuity and disaster recovery plans of high-exposure third-party SaaS vendors to proactively isolate and eliminate downstream single points of failure (SPOFs). \n\n• Verify fallback processing environments, ensuring that automated remediation workflows are fully provisioned and mapped before disruptions occur. \n\n• Serve as the technical disaster recovery authority during active live disruptions, seamlessly synchronizing recovery activities with existing tactical response teams. \n\n Qualifications \n\n Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table!\n\n *Required: \n\n• Certification: Active Certified Business Continuity Professional (CBCP) designation required.\n\n• Technical Domain Depth: Practical familiarity with cloud infrastructure platforms (AWS console operations), containerization ecosystems, database synchronization architectures, and centralized configuration directories.\n\n• Crisis Competency: Proven experience leading technical response or recovery workflows during high-severity live outages alongside incident management teams. \n\n• Communication: Exceptional verbal and written communications skills; ability to distill highly dense technical single points of failure (SPOFs) into clear, actionable financial and engineering risk metrics for senior security leadership.\n\n Desired: \n\n• Experience: 7+ years of dedicated technical Disaster Recovery program management experience in a highly scalable, cloud-native enterprise environment.\n\n• Bachelor's degree in a relevant field. \n\n Location \n\n This role will be remote, but is not eligible to be hired in CA, CT, NJ, NY, PA, WA, Washington D.C. area.\n\n Travel \n\n We prioritize connection and opportunities to build relationships with our customers and each other. For this role, you may be required to travel occasionally to participate in project or team in-person meetings.\n\n What We Offer \n\n Working at Twilio offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more. Offerings vary by location.\n\n Compensation \n\n *Please note the salary range information provided applies only to candidates residing in California, Colorado, Hawaii, Illinois, Maryland, Massachusetts, Minnesota, New Jersey, New York, Vermont, Washington D.C., and Washington State due to local requirements. Compensation for candidates in other locations will be discussed during the hiring process. Please note that hiring for this role is not restricted to the locations listed above. \n\n The estimated pay ranges for this role are as follows:\n\n• Based in Colorado, Hawaii, Illinois, Maryland (outside of the DC area), Massachusetts, Minnesota, or Vermont: $119,600 – $149,500 \n\n• Based in New York (outside of the NYC area), New Jersey (outside of the NYC area), Washington State (outside of the Seattle area), Washington D.C., Washington D.C. area, Maryland, or California (outside of the San Francisco Bay area): $126,640 - $158,300.\n\n• Based in California (within the San Francisco Bay area), New York (within the NYC area), New Jersey (within the NYC area), or Washington State (within the Seattle area): $140,720 - $175,900.\n\n• This role may be eligible to participate in Twilio’s equity plan and corporate bonus plan. All roles are eligible for the following benefits: health care insurance, 401(k) retirement account, paid sick time, paid personal time off, paid parental leave.\n\n The successful candidate’s starting salary will be determined based on permissible, non-discriminatory factors such as skills, experience, and geographic location. \n\n Applications for this role are intended to be accepted until 1/30/27, but may change based on business needs.\n . \n\n Twilio thinks big. Do you? \n\n We like to solve problems, take initiative, pitch in when needed, and are always up for trying new things. That's why we seek out colleagues who embody our values — something we call Twilio Magic . Additionally, we empower employees to build positive change in their communities by supporting their volunteering and donation efforts.\n\n So, if you're ready to unleash your full potential, do your best work, and be the best version of yourself, apply now! If this role isn't what you're looking for, please consider other open positions. \n . \n\n Stay alert to recruitment fraud \n\n We care about your safety. Scammers sometimes impersonate Twilio recruiters through fake job postings, emails, websites, or messages. Please ensure you are engaging with an official @ twilio.com email address. We will never ask for payment, gift cards, cryptocurrency, or banking information during the recruiting process. We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps.\n . \n\n Twilio is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Qualified applicants with arrest or conviction records will be considered for employment in accordance with the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Additionally, Twilio participates in the E-Verify program in certain locations, as required by law.",
+   "role_family": "Technical Program Management",
+   "seniority": "senior",
+   "fit_score": 77.2,
+   "tier": "tier_2",
+   "ats_readiness": 70.4,
+   "barriers": [],
+   "authorization": "eligible",
+   "matched_keywords": [
+    "safe",
+    "program manager",
+    "AI",
+    "senior",
+    "lead"
+   ],
+   "missing_supported": [
+    "cloud"
+   ],
+   "missing_unsupported": [
+    "metrics",
+    "director"
+   ],
+   "fit_notes": {
+    "functional": "Role family 'Technical Program Management' aligns well with candidate target families.",
+    "seniority": "Seniority band 'senior' vs candidate senior/lead/director level.",
+    "location_auth": "Role in Toronto / Canada / Remote — strong location match.",
+    "evidence": "2 requirement(s) backed by evidence library items: BELL-PAYMENTS-01, IBM-WEBMASTER-01."
+   }
   }
  },
  "runs": [
-  {
-   "started_at": "2026-10-19T17:12:24+00:00",
-   "fetched": 6540,
-   "passed_filter": 18,
-   "new": 0,
-   "updated": 17,
-   "closed": 0,
-   "new_tier1": 0,
-   "new_tier2": 0,
-   "source_errors": [
-    {
-     "source": "adzuna",
-     "company": "—",
-     "error": "not configured (set ADZUNA_APP_ID / ADZUNA_APP_KEY)"
-    }
-   ],
-   "sources": {
-    "Wealthsimple": 46,
-    "Cohere": 115,
-    "1Password": 74,
-    "KOHO": 6,
-    "Ramp": 168,
-    "Notion": 131,
-    "OpenAI": 809,
-    "Faire": 81,
-    "Instacart": 122,
-    "Okta": 385,
-    "Scale AI": 182,
-    "Coinbase": 227,
-    "Databricks": 901,
-    "Tenstorrent": 127,
-    "Anthropic": 663,
-    "Stripe": 723,
-    "Airbnb": 179,
-    "Dropbox": 18,
-    "Pinterest": 154,
-    "Lyft": 182,
-    "Cloudflare": 435,
-    "Twilio": 132,
-    "Figma": 140,
-    "Robinhood": 152,
-    "Palantir": 306,
-    "Spotify": 82
-   }
-  },
   {
    "started_at": "2026-10-20T15:24:16+00:00",
    "fetched": 6567,
@@ -4718,6 +4815,51 @@
     "Figma": 155,
     "Robinhood": 212,
     "Palantir": 312,
+    "Spotify": 0
+   }
+  },
+  {
+   "started_at": "2026-12-18T10:51:15+00:00",
+   "fetched": 6569,
+   "passed_filter": 29,
+   "new": 3,
+   "updated": 23,
+   "closed": 1,
+   "new_tier1": 1,
+   "new_tier2": 2,
+   "source_errors": [
+    {
+     "source": "adzuna",
+     "company": "—",
+     "error": "not configured (set ADZUNA_APP_ID / ADZUNA_APP_KEY)"
+    }
+   ],
+   "sources": {
+    "Wealthsimple": 20,
+    "Cohere": 130,
+    "1Password": 59,
+    "KOHO": 5,
+    "Ramp": 183,
+    "Notion": 172,
+    "OpenAI": 891,
+    "Faire": 64,
+    "Instacart": 89,
+    "Okta": 337,
+    "Scale AI": 153,
+    "Coinbase": 223,
+    "Databricks": 751,
+    "Tenstorrent": 141,
+    "Anthropic": 719,
+    "Stripe": 741,
+    "Airbnb": 180,
+    "Dropbox": 85,
+    "Pinterest": 131,
+    "Lyft": 148,
+    "Cloudflare": 557,
+    "Twilio": 107,
+    "Figma": 155,
+    "Robinhood": 214,
+    "Palantir": 314,
     "Spotify": 0
    }
   }
